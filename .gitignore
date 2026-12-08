@@ -1,0 +1,31 @@
+*.egg-info/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+
+# Data & models (reproducible via CLI)
+data/raw/
+data/processed/
+/models/
+
+# Environment
+.env
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+*.swp
+
+# Test / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Outputs
+/predictions.json
+__pycache__/

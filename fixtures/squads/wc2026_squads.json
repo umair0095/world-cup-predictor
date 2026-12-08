@@ -1,0 +1,206 @@
+{
+  "updated": "2026-05-23",
+  "note": "Player ratings are 0-100 squad quality estimates from club level, caps, and May 2026 announced rosters. Top-11 average is used as squad_strength.",
+  "teams": {
+    "England": {
+      "announced": "2026-05-22",
+      "source": "englandfootball.com",
+      "players": [
+        {"name": "Harry Kane", "rating": 88},
+        {"name": "Bukayo Saka", "rating": 87},
+        {"name": "Declan Rice", "rating": 86},
+        {"name": "Jude Bellingham", "rating": 89},
+        {"name": "Jordan Pickford", "rating": 83},
+        {"name": "John Stones", "rating": 84},
+        {"name": "Marc Guehi", "rating": 83},
+        {"name": "Reece James", "rating": 84},
+        {"name": "Eberechi Eze", "rating": 85},
+        {"name": "Anthony Gordon", "rating": 82},
+        {"name": "Morgan Rogers", "rating": 82},
+        {"name": "Noni Madueke", "rating": 81},
+        {"name": "Ollie Watkins", "rating": 82},
+        {"name": "Ivan Toney", "rating": 81},
+        {"name": "Marcus Rashford", "rating": 83},
+        {"name": "Dean Henderson", "rating": 80},
+        {"name": "James Trafford", "rating": 78},
+        {"name": "Dan Burn", "rating": 79},
+        {"name": "Ezri Konsa", "rating": 82},
+        {"name": "Tino Livramento", "rating": 80},
+        {"name": "Nico O'Reilly", "rating": 79},
+        {"name": "Jarell Quansah", "rating": 79},
+        {"name": "Djed Spence", "rating": 78},
+        {"name": "Elliot Anderson", "rating": 80},
+        {"name": "Jordan Henderson", "rating": 79},
+        {"name": "Kobbie Mainoo", "rating": 81}
+      ]
+    },
+    "Germany": {
+      "announced": "2026-05-21",
+      "source": "fifa.com",
+      "players": [
+        {"name": "Jamal Musiala", "rating": 88},
+        {"name": "Florian Wirtz", "rating": 87},
+        {"name": "Joshua Kimmich", "rating": 86},
+        {"name": "Antonio Rudiger", "rating": 85},
+        {"name": "Nico Schlotterbeck", "rating": 84},
+        {"name": "Jonathan Tah", "rating": 84},
+        {"name": "Manuel Neuer", "rating": 83},
+        {"name": "Kai Havertz", "rating": 83},
+        {"name": "Leroy Sane", "rating": 82},
+        {"name": "David Raum", "rating": 80},
+        {"name": "Angelo Stiller", "rating": 81},
+        {"name": "Aleksandar Pavlovic", "rating": 80},
+        {"name": "Leon Goretzka", "rating": 81},
+        {"name": "Maximilian Beier", "rating": 79},
+        {"name": "Nick Woltemade", "rating": 79},
+        {"name": "Deniz Undav", "rating": 78},
+        {"name": "Malick Thiaw", "rating": 81},
+        {"name": "Waldemar Anton", "rating": 79},
+        {"name": "Nathaniel Brown", "rating": 77},
+        {"name": "Nadiem Amiri", "rating": 78},
+        {"name": "Pascal Gross", "rating": 79},
+        {"name": "Lennart Karl", "rating": 76},
+        {"name": "Jamie Leweling", "rating": 77},
+        {"name": "Felix Nmecha", "rating": 78},
+        {"name": "Oliver Baumann", "rating": 79},
+        {"name": "Alexander Nubel", "rating": 78}
+      ]
+    },
+    "South Korea": {
+      "announced": "2026-05-16",
+      "source": "fifa.com",
+      "players": [
+        {"name": "Son Heung-min", "rating": 84},
+        {"name": "Kim Min-jae", "rating": 83},
+        {"name": "Lee Kang-in", "rating": 82},
+        {"name": "Hwang Hee-chan", "rating": 80},
+        {"name": "Hwang In-beom", "rating": 79},
+        {"name": "Lee Jae-sung", "rating": 78},
+        {"name": "Kim Seung-gyu", "rating": 77},
+        {"name": "Jo Hyeon-woo", "rating": 76},
+        {"name": "Cho Gue-sung", "rating": 77},
+        {"name": "Oh Hyeon-gyu", "rating": 76},
+        {"name": "Bae Jun-ho", "rating": 75},
+        {"name": "Eom Ji-sung", "rating": 74},
+        {"name": "Paik Seung-ho", "rating": 74},
+        {"name": "Lee Dong-gyeong", "rating": 73},
+        {"name": "Yang Hyun-jun", "rating": 73},
+        {"name": "Kim Jin-gyu", "rating": 72},
+        {"name": "Jens Castrop", "rating": 72},
+        {"name": "Lee Han-beom", "rating": 72},
+        {"name": "Lee Ki-hyuk", "rating": 71},
+        {"name": "Kim Moon-hwan", "rating": 71},
+        {"name": "Seol Young-woo", "rating": 71},
+        {"name": "Lee Tae-seok", "rating": 70},
+        {"name": "Park Jin-seob", "rating": 70},
+        {"name": "Kim Tae-hyeon", "rating": 70},
+        {"name": "Cho Yu-min", "rating": 69},
+        {"name": "Song Bum-keun", "rating": 72}
+      ]
+    },
+    "Scotland": {
+      "announced": "2026-05-20",
+      "source": "skysports.com",
+      "players": [
+        {"name": "Andrew Robertson", "rating": 82},
+        {"name": "Kieran Tierney", "rating": 80},
+        {"name": "Scott McTominay", "rating": 81},
+        {"name": "John McGinn", "rating": 80},
+        {"name": "Angus Gunn", "rating": 76},
+        {"name": "Lewis Ferguson", "rating": 78},
+        {"name": "Che Adams", "rating": 77},
+        {"name": "Lyndon Dykes", "rating": 75},
+        {"name": "Ryan Christie", "rating": 77},
+        {"name": "Billy Gilmour", "rating": 78},
+        {"name": "Grant Hanley", "rating": 75},
+        {"name": "Jack Hendry", "rating": 74},
+        {"name": "Anthony Ralston", "rating": 74},
+        {"name": "Ross McCrorie", "rating": 73},
+        {"name": "Kenny McLean", "rating": 74},
+        {"name": "Callum McGregor", "rating": 77},
+        {"name": "Ryan Jack", "rating": 74},
+        {"name": "Tommy Conway", "rating": 73},
+        {"name": "Lawrence Shankland", "rating": 74},
+        {"name": "Ben Doak", "rating": 75},
+        {"name": "James Forrest", "rating": 73},
+        {"name": "Liam Kelly", "rating": 72},
+        {"name": "Zander Clark", "rating": 72},
+        {"name": "Ross Stewart", "rating": 73},
+        {"name": "John Souttar", "rating": 74},
+        {"name": "Ryan Porteous", "rating": 73}
+      ]
+    },
+    "France": {
+      "announced": null,
+      "source": "estimated from FIFA ranking + squad depth",
+      "players": [
+        {"name": "Mbappe", "rating": 91}, {"name": "Griezmann", "rating": 86},
+        {"name": "Dembele", "rating": 87}, {"name": "Saliba", "rating": 87},
+        {"name": "Kounde", "rating": 85}, {"name": "Tchouameni", "rating": 86},
+        {"name": "Camavinga", "rating": 86}, {"name": "Upamecano", "rating": 84},
+        {"name": "Maignan", "rating": 85}, {"name": "Kolo Muani", "rating": 83},
+        {"name": "Thuram", "rating": 84}
+      ]
+    },
+    "Spain": {
+      "announced": null,
+      "source": "estimated",
+      "players": [
+        {"name": "Yamal", "rating": 89}, {"name": "Pedri", "rating": 88},
+        {"name": "Rodri", "rating": 89}, {"name": "Morata", "rating": 83},
+        {"name": "Carvajal", "rating": 85}, {"name": "Laporte", "rating": 84},
+        {"name": "Simon", "rating": 84}, {"name": "Olmo", "rating": 85},
+        {"name": "Williams", "rating": 86}, {"name": "Cucurella", "rating": 82},
+        {"name": "Merino", "rating": 83}
+      ]
+    },
+    "Argentina": {
+      "announced": null,
+      "source": "estimated",
+      "players": [
+        {"name": "Messi", "rating": 86}, {"name": "Alvarez", "rating": 86},
+        {"name": "Martinez", "rating": 85}, {"name": "Mac Allister", "rating": 86},
+        {"name": "Fernandez", "rating": 84}, {"name": "Romero", "rating": 85},
+        {"name": "Molina", "rating": 83}, {"name": "Lautaro", "rating": 86},
+        {"name": "Dibu", "rating": 85}, {"name": "De Paul", "rating": 84},
+        {"name": "Tagliafico", "rating": 81}
+      ]
+    },
+    "Brazil": {
+      "announced": null,
+      "source": "estimated",
+      "players": [
+        {"name": "Vinicius", "rating": 90}, {"name": "Rodrygo", "rating": 86},
+        {"name": "Paqueta", "rating": 84}, {"name": "Casemiro", "rating": 84},
+        {"name": "Marquinhos", "rating": 86}, {"name": "Alisson", "rating": 87},
+        {"name": "Raphinha", "rating": 85}, {"name": "Endrick", "rating": 80},
+        {"name": "Danilo", "rating": 82}, {"name": "Bruno G", "rating": 84},
+        {"name": "Bento", "rating": 82}
+      ]
+    },
+    "United States": {
+      "announced": null,
+      "source": "estimated",
+      "players": [
+        {"name": "Pulisic", "rating": 83}, {"name": "Reyna", "rating": 82},
+        {"name": "Musah", "rating": 80}, {"name": "Adams", "rating": 81},
+        {"name": "Turner", "rating": 79}, {"name": "McKennie", "rating": 80},
+        {"name": "Weah", "rating": 79}, {"name": "Balogun", "rating": 78},
+        {"name": "Robinson", "rating": 79}, {"name": "Richards", "rating": 78},
+        {"name": "Dest", "rating": 78}
+      ]
+    },
+    "Mexico": {
+      "announced": null,
+      "source": "estimated",
+      "players": [
+        {"name": "Ochoa", "rating": 78}, {"name": "Lozano", "rating": 79},
+        {"name": "Alvarez", "rating": 78}, {"name": "Jimenez", "rating": 77},
+        {"name": "Vega", "rating": 77}, {"name": "Montiel", "rating": 76},
+        {"name": "Araujo", "rating": 77}, {"name": "Guardado", "rating": 75},
+        {"name": "Sanchez", "rating": 76}, {"name": "Martin", "rating": 76},
+        {"name": "Romo", "rating": 75}
+      ]
+    }
+  }
+}

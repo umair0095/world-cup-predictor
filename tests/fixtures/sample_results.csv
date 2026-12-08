@@ -1,0 +1,7 @@
+date,home_team,away_team,home_score,away_score,tournament,city,country,neutral
+2020-01-01,TeamA,TeamB,2,0,Friendly,CityA,CountryA,FALSE
+2020-02-01,TeamB,TeamC,1,1,Friendly,CityB,CountryB,FALSE
+2020-03-01,TeamA,TeamC,3,1,Friendly,CityC,CountryC,FALSE
+2020-04-01,TeamC,TeamA,0,2,Friendly,CityD,CountryD,FALSE
+2020-05-01,TeamB,TeamA,1,2,Friendly,CityE,CountryE,FALSE
+2020-06-01,TeamA,TeamB,1,1,World Cup,CityF,CountryF,TRUE

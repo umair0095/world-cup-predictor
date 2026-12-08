@@ -1,0 +1,654 @@
+{
+  "tournament": "FIFA World Cup 2026",
+  "format": "48 teams, 12 groups of 4 (official draw)",
+  "matches": [
+    {
+      "match_id": "wc2026-001",
+      "group": "A",
+      "date": "2026-06-11",
+      "home": "Czech Republic",
+      "away": "Mexico",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-002",
+      "group": "A",
+      "date": "2026-06-12",
+      "home": "Czech Republic",
+      "away": "South Africa",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-003",
+      "group": "A",
+      "date": "2026-06-13",
+      "home": "Czech Republic",
+      "away": "South Korea",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-004",
+      "group": "A",
+      "date": "2026-06-14",
+      "home": "Mexico",
+      "away": "South Africa",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-005",
+      "group": "A",
+      "date": "2026-06-15",
+      "home": "Mexico",
+      "away": "South Korea",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-006",
+      "group": "A",
+      "date": "2026-06-16",
+      "home": "South Africa",
+      "away": "South Korea",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-007",
+      "group": "B",
+      "date": "2026-06-17",
+      "home": "Bosnia and Herzegovina",
+      "away": "Canada",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-008",
+      "group": "B",
+      "date": "2026-06-18",
+      "home": "Bosnia and Herzegovina",
+      "away": "Qatar",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-009",
+      "group": "B",
+      "date": "2026-06-19",
+      "home": "Bosnia and Herzegovina",
+      "away": "Switzerland",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-010",
+      "group": "B",
+      "date": "2026-06-20",
+      "home": "Canada",
+      "away": "Qatar",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-011",
+      "group": "B",
+      "date": "2026-06-21",
+      "home": "Canada",
+      "away": "Switzerland",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-012",
+      "group": "B",
+      "date": "2026-06-22",
+      "home": "Qatar",
+      "away": "Switzerland",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-013",
+      "group": "C",
+      "date": "2026-06-23",
+      "home": "Brazil",
+      "away": "Haiti",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-014",
+      "group": "C",
+      "date": "2026-06-24",
+      "home": "Brazil",
+      "away": "Morocco",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-015",
+      "group": "C",
+      "date": "2026-06-10",
+      "home": "Brazil",
+      "away": "Scotland",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-016",
+      "group": "C",
+      "date": "2026-06-11",
+      "home": "Haiti",
+      "away": "Morocco",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-017",
+      "group": "C",
+      "date": "2026-06-12",
+      "home": "Haiti",
+      "away": "Scotland",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-018",
+      "group": "C",
+      "date": "2026-06-13",
+      "home": "Morocco",
+      "away": "Scotland",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-019",
+      "group": "D",
+      "date": "2026-06-14",
+      "home": "Australia",
+      "away": "Paraguay",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-020",
+      "group": "D",
+      "date": "2026-06-15",
+      "home": "Australia",
+      "away": "Turkey",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-021",
+      "group": "D",
+      "date": "2026-06-16",
+      "home": "Australia",
+      "away": "United States",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-022",
+      "group": "D",
+      "date": "2026-06-17",
+      "home": "Paraguay",
+      "away": "Turkey",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-023",
+      "group": "D",
+      "date": "2026-06-18",
+      "home": "Paraguay",
+      "away": "United States",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-024",
+      "group": "D",
+      "date": "2026-06-19",
+      "home": "Turkey",
+      "away": "United States",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-025",
+      "group": "E",
+      "date": "2026-06-20",
+      "home": "Curacao",
+      "away": "Ecuador",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-026",
+      "group": "E",
+      "date": "2026-06-21",
+      "home": "Curacao",
+      "away": "Germany",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-027",
+      "group": "E",
+      "date": "2026-06-22",
+      "home": "Curacao",
+      "away": "Ivory Coast",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-028",
+      "group": "E",
+      "date": "2026-06-23",
+      "home": "Ecuador",
+      "away": "Germany",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-029",
+      "group": "E",
+      "date": "2026-06-24",
+      "home": "Ecuador",
+      "away": "Ivory Coast",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-030",
+      "group": "E",
+      "date": "2026-06-10",
+      "home": "Germany",
+      "away": "Ivory Coast",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-031",
+      "group": "F",
+      "date": "2026-06-11",
+      "home": "Japan",
+      "away": "Netherlands",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-032",
+      "group": "F",
+      "date": "2026-06-12",
+      "home": "Japan",
+      "away": "Sweden",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-033",
+      "group": "F",
+      "date": "2026-06-13",
+      "home": "Japan",
+      "away": "Tunisia",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-034",
+      "group": "F",
+      "date": "2026-06-14",
+      "home": "Netherlands",
+      "away": "Sweden",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-035",
+      "group": "F",
+      "date": "2026-06-15",
+      "home": "Netherlands",
+      "away": "Tunisia",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-036",
+      "group": "F",
+      "date": "2026-06-16",
+      "home": "Sweden",
+      "away": "Tunisia",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-037",
+      "group": "G",
+      "date": "2026-06-17",
+      "home": "Belgium",
+      "away": "Egypt",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-038",
+      "group": "G",
+      "date": "2026-06-18",
+      "home": "Belgium",
+      "away": "Iran",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-039",
+      "group": "G",
+      "date": "2026-06-19",
+      "home": "Belgium",
+      "away": "New Zealand",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-040",
+      "group": "G",
+      "date": "2026-06-20",
+      "home": "Egypt",
+      "away": "Iran",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-041",
+      "group": "G",
+      "date": "2026-06-21",
+      "home": "Egypt",
+      "away": "New Zealand",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-042",
+      "group": "G",
+      "date": "2026-06-22",
+      "home": "Iran",
+      "away": "New Zealand",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-043",
+      "group": "H",
+      "date": "2026-06-23",
+      "home": "Cape Verde",
+      "away": "Saudi Arabia",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-044",
+      "group": "H",
+      "date": "2026-06-24",
+      "home": "Cape Verde",
+      "away": "Spain",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-045",
+      "group": "H",
+      "date": "2026-06-10",
+      "home": "Cape Verde",
+      "away": "Uruguay",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-046",
+      "group": "H",
+      "date": "2026-06-11",
+      "home": "Saudi Arabia",
+      "away": "Spain",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-047",
+      "group": "H",
+      "date": "2026-06-12",
+      "home": "Saudi Arabia",
+      "away": "Uruguay",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-048",
+      "group": "H",
+      "date": "2026-06-13",
+      "home": "Spain",
+      "away": "Uruguay",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-049",
+      "group": "I",
+      "date": "2026-06-14",
+      "home": "France",
+      "away": "Iraq",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-050",
+      "group": "I",
+      "date": "2026-06-15",
+      "home": "France",
+      "away": "Norway",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-051",
+      "group": "I",
+      "date": "2026-06-16",
+      "home": "France",
+      "away": "Senegal",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-052",
+      "group": "I",
+      "date": "2026-06-17",
+      "home": "Iraq",
+      "away": "Norway",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-053",
+      "group": "I",
+      "date": "2026-06-18",
+      "home": "Iraq",
+      "away": "Senegal",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-054",
+      "group": "I",
+      "date": "2026-06-19",
+      "home": "Norway",
+      "away": "Senegal",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-055",
+      "group": "J",
+      "date": "2026-06-20",
+      "home": "Algeria",
+      "away": "Argentina",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-056",
+      "group": "J",
+      "date": "2026-06-21",
+      "home": "Algeria",
+      "away": "Austria",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-057",
+      "group": "J",
+      "date": "2026-06-22",
+      "home": "Algeria",
+      "away": "Jordan",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-058",
+      "group": "J",
+      "date": "2026-06-23",
+      "home": "Argentina",
+      "away": "Austria",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-059",
+      "group": "J",
+      "date": "2026-06-24",
+      "home": "Argentina",
+      "away": "Jordan",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-060",
+      "group": "J",
+      "date": "2026-06-10",
+      "home": "Austria",
+      "away": "Jordan",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-061",
+      "group": "K",
+      "date": "2026-06-11",
+      "home": "Colombia",
+      "away": "DR Congo",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-062",
+      "group": "K",
+      "date": "2026-06-12",
+      "home": "Colombia",
+      "away": "Portugal",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-063",
+      "group": "K",
+      "date": "2026-06-13",
+      "home": "Colombia",
+      "away": "Uzbekistan",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-064",
+      "group": "K",
+      "date": "2026-06-14",
+      "home": "DR Congo",
+      "away": "Portugal",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-065",
+      "group": "K",
+      "date": "2026-06-15",
+      "home": "DR Congo",
+      "away": "Uzbekistan",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-066",
+      "group": "K",
+      "date": "2026-06-16",
+      "home": "Portugal",
+      "away": "Uzbekistan",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-067",
+      "group": "L",
+      "date": "2026-06-17",
+      "home": "Croatia",
+      "away": "England",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-068",
+      "group": "L",
+      "date": "2026-06-18",
+      "home": "Croatia",
+      "away": "Ghana",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-069",
+      "group": "L",
+      "date": "2026-06-19",
+      "home": "Croatia",
+      "away": "Panama",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-070",
+      "group": "L",
+      "date": "2026-06-20",
+      "home": "England",
+      "away": "Ghana",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-071",
+      "group": "L",
+      "date": "2026-06-21",
+      "home": "England",
+      "away": "Panama",
+      "neutral": true,
+      "stage": "group"
+    },
+    {
+      "match_id": "wc2026-072",
+      "group": "L",
+      "date": "2026-06-22",
+      "home": "Ghana",
+      "away": "Panama",
+      "neutral": true,
+      "stage": "group"
+    }
+  ]
+}
